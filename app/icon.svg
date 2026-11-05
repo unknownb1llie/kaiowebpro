@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
+  <title>Kaio Silva</title>
+  <rect width="80" height="80" rx="19" fill="#10150c"/>
+  <g fill="#c8ff00" transform="translate(4 10) scale(.88)">
+    <path d="M8 17 19 6v26L36 15h15L29 37l12 15H27l-8-11v11H8z"/>
+    <path d="M54 23h20L64 33H53l-5 5h15v11L49 61H29l10-10h10l5-5H39V35z"/>
+  </g>
+</svg>
